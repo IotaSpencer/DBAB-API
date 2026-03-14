@@ -1,0 +1,20 @@
+{
+  "bot": {
+    "token": "YOUR_BOT_TOKEN_HERE"
+  },
+  "mysql": {
+    "host": "localhost",
+    "user": "root",
+    "password": "your_password",
+    "database": "dbab_bot",
+    "port": 3306
+  },
+  "discord": {
+    "client_id": "YOUR_DISCORD_APP_ID",
+    "client_secret": "YOUR_DISCORD_APP_SECRET",
+    "redirect_uri": "http://localhost:5173/auth/discord/callback"
+  },
+  "jwt": {
+    "secret": "your_very_secret_jwt_key_change_this_in_production"
+  }
+}

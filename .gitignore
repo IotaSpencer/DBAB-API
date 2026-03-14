@@ -2,3 +2,22 @@ node_modules/
 .idea/
 access.log
 .ruby-version
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+env/
+.venv
+.env
+.env.local
+.pytest_cache/
+*.log
+.DS_Store
