@@ -11,7 +11,5 @@ class UserCache(Base):
     avatarDecorationURL = Column(Text, nullable=True)
     avatarURL = Column(Text, nullable=True)
     username = Column(Text, nullable=True)
-    bot = Column(Boolean, nullable=True)
-    system = Column(Boolean, nullable=True)
     nicknames = Column(JSON, nullable=True)
     updatedAt = Column(DateTime, nullable=False, default=datetime.utcnow, onupdate=datetime.utcnow)

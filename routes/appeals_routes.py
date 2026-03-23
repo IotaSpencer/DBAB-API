@@ -26,7 +26,7 @@ class AppealResponse(BaseModel):
 
 @router.get("/")
 async def get_all_appeals(
-    limit: int = Query(25, ge=1, le=100),
+    limit: int = Query(10, ge=1, le=100),
     page: int = Query(0, ge=0, le=1000),
     db: Session = Depends(get_db)
 ):

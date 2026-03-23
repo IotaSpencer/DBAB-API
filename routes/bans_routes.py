@@ -12,14 +12,14 @@ router = APIRouter(prefix="/bans", tags=["bans"])
 
 class BanCreate(BaseModel):
     reason: str
-    expires: datetime = None
+    expires: datetime = None # pyright: ignore[reportAssignmentType]
 
 class BanResponse(BaseModel):
     id: int
     userID: str
     serverID: str
     reason: str
-    expiresAt: datetime = None
+    expiresAt: datetime = None # pyright: ignore[reportAssignmentType]
     createdAt: datetime
 
 @router.get("/{server_id}")
